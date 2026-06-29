@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Brian 👋
 
-<!--
-**GuitarB/GuitarB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **TrimQuote**, the quoting and shop management platform built specifically for professional upholstery shops.
 
-Here are some ideas to get you started:
+## Mission
+Helping upholstery shops spend less time quoting jobs and more time growing their business.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Project
+
+# 🚗 TrimQuote
+Professional quoting and shop management software built exclusively for automotive upholstery businesses.
+
+Current features include:
+
+- Job quoting
+- Customer management
+- Shop dashboard
+- Stripe subscriptions
+- Photo uploads
+- Quote history
+- Business reporting
+
+---
+
+## About Me
+
+I'm an automotive upholsterer and shop owner who builds software to solve real problems inside upholstery shops.
+
+Rather than creating generic business software, I focus on tools designed specifically for the trim industry.
+
+---
+
+## Current Focus
+
+- Improving TrimQuote
+- Listening to customer feedback
+- Building features that save shops time and increase profitability
+
+---
+
+## Connect
+
+🌐 https://trimquoteapp.com
+
+💼 LinkedIn:
+https://www.linkedin.com/in/brian-bible
+
+𝕏
+https://x.com/TrimQuote
